@@ -3,6 +3,10 @@
 > **MATLAB implementation of a complete robot motion pipeline for the Kinova Gen3 7-DOF arm** —
 > custom Damped Least-Squares IK solver, cubic polynomial joint-space trajectory planner, and live animation. No toolbox IK objects required.
 
+![The arm moving through its waypoints, shown in red](assets/demo.gif)
+
+In this run the arm reached all five waypoints within 0.2 mm.
+
 ---
 
 ## What This Does
